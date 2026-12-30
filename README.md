@@ -1,5 +1,13 @@
 # NetScannerDesktop
 
+> [!IMPORTANT]
+> **This app has moved to
+> [Criseda/NetScanner](https://github.com/Criseda/NetScanner/tree/main/apps/windows)**,
+> together with the engine and the macOS app. New versions, from 2.0.0
+> on, are [released there](https://github.com/Criseda/NetScanner/releases),
+> and so is the place for issues and pull requests. This repository is
+> no longer updated. The releases up to 1.3.0 stay here.
+
 WinUI 3 frontend for [NetScanner](https://github.com/Criseda/NetScanner)
 (the Zig LAN scanner). No scanning logic lives here — the app runs the
 `ns` engine and shows its results in a Windows 11 style UI: find live
